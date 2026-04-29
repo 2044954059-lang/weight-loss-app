@@ -1,0 +1,3 @@
+node_modules/
+.trae/
+.claude/settings.local.json
